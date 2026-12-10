@@ -3,14 +3,14 @@ name: Presenter runtime sync
 on:
   pull_request:
     paths:
-      - "guizang-ppt-skill/assets/template*.html"
-      - "guizang-ppt-skill/scripts/check-presenter-runtime-sync.mjs"
+      - "slides-html-editoriais/assets/template*.html"
+      - "slides-html-editoriais/scripts/check-presenter-runtime-sync.mjs"
       - ".github/workflows/presenter-runtime-sync.yml"
   push:
     branches: [main]
     paths:
-      - "guizang-ppt-skill/assets/template*.html"
-      - "guizang-ppt-skill/scripts/check-presenter-runtime-sync.mjs"
+      - "slides-html-editoriais/assets/template*.html"
+      - "slides-html-editoriais/scripts/check-presenter-runtime-sync.mjs"
       - ".github/workflows/presenter-runtime-sync.yml"
 
 jobs:
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: guizang-ppt-skill
+        working-directory: slides-html-editoriais
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
